@@ -1,3 +1,4 @@
+![flounder](./flounder.png)
 # Flounder - A Lister
 
 **Flounder** is a Listing Agent (or "Lister") operating a very basic service enabling other agents to post items wanted or for-sale.
